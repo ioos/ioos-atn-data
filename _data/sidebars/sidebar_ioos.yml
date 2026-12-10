@@ -97,6 +97,10 @@ entries:
       url: /ndbc-gts.html
       output: web
 
+    - title: Multisensor Tag Data Submission
+      url: /multisensor-tags.html
+      output: web
+
     - title: NCEI Archive
       url: /atn-archive.html
       output: web
