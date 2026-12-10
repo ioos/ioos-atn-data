@@ -4,7 +4,7 @@ keywords: [ioos, metadata, netCDF, profiles, acoustic, video]
 tags: [ioos, metadata, netCDF, profiles, acoustic, video]
 toc: false
 #permalink: index.html
-summary: This page documents the guidelines for packaging multisensor tag data.
+summary: This page documents the guidelines for packaging multisensor tag data and submitting to ATN.
 mermaid: true
 ---
 
@@ -37,13 +37,12 @@ EDIT THIS WORKFLOW TO DOCUMENT MULTISENSOR DATA FLOW
 }%%
 
 flowchart TD
-    A[Animal-based profile data*] --> B[Data pre-processing]
-    B --> C[Encode as BUFR message<br/>+ Generate Section 4 Table]
-    C --> D{Data generated<br/>within last 96 hours?}
-    D -->|Yes| E[Submit to National Data Buoy Center]
-    D -->|No| F[Not submitted]
-    E --> G[National Weather Service Telecommunication Gateway]
-    G --> F[Global Telecommunications System]
+    A[Multisensor tag deployed on animal] --> B[sensor captured]
+    B --> C[collect all source data files]
+    C --> D[Process sensor data to netCDF]
+    D --> E[Compile netCDF data and ancillary data files including audio, video]
+    E --> G[Package files using BagIt]
+    G --> F[Send to ATN]
 ```
 *Please see the [ATN DAC Flow Overview](https://ioos.github.io/ioos-atn-data/overview.html) for the full ATN data flow.
 
