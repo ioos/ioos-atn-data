@@ -122,16 +122,17 @@ flowchart TB
 
 The ATN DAC aggregates data from a variety of data sources both manually transferred by data providers or sourced directly from a tag manufacturer's API or web server when available. ATN projects and new deployments need to first be registered through the [ATN Data Registration App (ADR)](https://dacregistration.atn.ioos.us/accounts/login/?next=/) in order to be integrated into the ATN DAC. After registration, the ATN Data Coordinator will work with the data provider(s) to ensure metadata have been appropriately provide and confirm approval of data relase prior to integration into the DAC. 
 
-Once approved and released, the ATN DAC can pull deployment data automatically from the following tag manufacturers, checking for incoming data every 30 minutes or every 2 hours, depending on the source:
+Once approved and released, the ATN DAC can pull deployment data automatically from the following sources, checking for incoming data every 30 minutes or every 2 hours, depending on the source:
 - [Wildlife Computers](https://wildlifecomputers.com/) (WC)
 - [Sea Mammal Research Unit](https://www.smru.st-andrews.ac.uk/index.html) (SMRU)
+- [Lotek](https://www.lotek.com/)
 - [Woods Hole Group (a CLS North American company)](https://www.woodsholegroup.com/)
 
 Manual data integration is required when deployment or tag data are not available through a web-accessible pathway listed above. For these cases, PIs can work with the ATN Data Coordinator after registering their project in the ADR to gain access to the ATN Research Workspace Campaign for secure transfers. 
 
 Examples of manual data integration include:
-- Tags manufactured by providers other than Wildlife Computers and Sea Mammal Research Unit, unless tag data is available via the Woods Hole Group's CLS America data API
-- Data recovered directly from a tag, such as pop-up satellite archival tags (PSAT), that are not accessible from one of the above data sources
+- Data from tags whose feeds are not available through any of the automated sources listed above
+- Data recovered directly from tags, such as pop-up satellite archival tags (PSATs), when the recovered files are not available through an automated feed
 - Historical, legacy, or otherwise non-standard datasets that require additional review, mapping, or reformatting before they can enter the standard processing workflow
 - Data for which access credentials, release permissions, metadata, or other required information are not yet available through an automated connection
 

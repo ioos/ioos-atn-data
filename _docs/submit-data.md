@@ -25,7 +25,7 @@ Office at <data.ioos@noaa.gov>.
 ## Data Submitted through a Satellite Tag Vendor
 
 If your telemetry data can be made available to the ATN DAC through a
-satellite tag vendor (e.g., Wildlife Computers, SMRU), follow these
+satellite tag vendor (e.g., Wildlife Computers, SMRU, Lotek), follow these
 steps:
 
 ### Step 1: Register your tags
@@ -56,7 +56,7 @@ and deployment metadata, and contact you with questions.
 ### Step 2: Grant the ATN DAC access to your data feeds
 
 1.  The ATN DC will then contact the tag vendor(s) (e.g., Wildlife
-    Computers, SMRU) and request data access
+    Computers, SMRU, Lotek) and request data access
 2.  Reply to the data access request(s) with your approval for release
 
 Once your project and deployment metadata have been finalized and your
